@@ -1,83 +1,74 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111111,100:2b2b2b&height=220&section=header&text=Maks%20Zablinkov&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=TypeScript%20%E2%80%A2%20Electron%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js&descSize=17&descAlignY=57" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:090d16,50:111827,100:1e293b&height=220&section=header&text=Maks%20Zablinkov&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desktop%20Engineering%20%E2%80%A2%20Full-Stack%20Systems%20%E2%80%A2%20TypeScript&descSize=16&descAlignY=60" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2500&pause=900&color=F5F5F5&center=true&vCenter=true&width=850&lines=TypeScript+%E2%80%A2+Electron+%E2%80%A2+Next.js+%E2%80%A2+Node.js;Building+desktop+apps+%26+full-stack+systems.;Clean+architecture.+Fast+delivery.;Turning+ideas+into+solid+code." />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=TypeScript+%E2%80%A2+Electron+%E2%80%A2+Next.js+%E2%80%A2+Node.js;Engineering+cross-platform+desktop+applications.;Building+modern+web+platforms+powered+by+Next.js.;Architecting+reliable+microservices+%26+APIs.;Clean+architecture.+Fast+delivery.+Zero+bloat." />
 
 </div>
 
 ---
 
-## `whoami`
+### ⚡ System Profile
 
-```txt
-name        Maks Zablinkov
-username    makszablinkov
-role        Full-Stack & Desktop Developer
-stack       TypeScript, Electron, Next.js, Node.js
-focus       desktop apps, scalable web backends, responsive UIs
-status      shipping clean code
+```yaml
+developer:  Maks Zablinkov (@makszablinkov)
+specialty:  Desktop Applications & Full-Stack Systems
+core_stack: TypeScript • Electron • Next.js • Node.js
+database:   PostgreSQL • Prisma ORM • Redis
+focus:      Snappy UI, clean IPC bridges, resilient microservices
+status:     Actively engineering & shipping
+philosophy: Build reliable tools. Keep code modular. Eliminate bloat.
 ```
 
 ---
 
-## Current Build
-
-```txt
-working on   cross-platform desktop apps & modern web services
-learning     high-performance systems & runtime architecture
-using        TypeScript, Electron, Next.js, React, Node.js
-style        clean monochrome, dark aesthetic, zero slop
-```
-
----
-
-## Tech Stack
+### 🛠 Tech Stack
 
 <div align="center">
 
-### Core
+#### Desktop & Frontend
 
-<img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white" />
-
-<br/>
-
-### Desktop & Frontend
-
-<img src="https://img.shields.io/badge/Electron-111111?style=for-the-badge&logo=electron&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Electron-0F1420?style=for-the-badge&logo=electron&logoColor=47848F" />
+<img src="https://img.shields.io/badge/Next.js-0F1420?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-0F1420?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F1420?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
 
 <br/>
 
-### Runtime & Backend
+#### Core & Runtimes
 
-<img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-111111?style=for-the-badge&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-111111?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-0F1420?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/JavaScript-0F1420?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Node.js-0F1420?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+<img src="https://img.shields.io/badge/HTML5-0F1420?style=for-the-badge&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/CSS3-0F1420?style=for-the-badge&logo=css3&logoColor=1572B6" />
 
 <br/>
 
-### Workflow & Tools
+#### Backend & Data
 
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/NPM-111111?style=for-the-badge&logo=npm&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-0F1420?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-0F1420?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/Prisma-0F1420?style=for-the-badge&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-0F1420?style=for-the-badge&logo=redis&logoColor=DC382D" />
+<img src="https://img.shields.io/badge/REST_API-0F1420?style=for-the-badge&logo=fastapi&logoColor=009688" />
+
+<br/>
+
+#### Toolchain & Workflow
+
+<img src="https://img.shields.io/badge/Git-0F1420?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-0F1420?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-0F1420?style=for-the-badge&logo=githubactions&logoColor=2088FF" />
+<img src="https://img.shields.io/badge/VS_Code-0F1420?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
+<img src="https://img.shields.io/badge/Vite-0F1420?style=for-the-badge&logo=vite&logoColor=646CFF" />
+<img src="https://img.shields.io/badge/pnpm-0F1420?style=for-the-badge&logo=pnpm&logoColor=F69220" />
 
 </div>
 
 ---
 
-## Project Showcase
+### 📦 Selected Projects
 
 <div align="center">
 
@@ -87,13 +78,7 @@ style        clean monochrome, dark aesthetic, zero slop
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=makszablinkov&theme=github_dark" />
-
-</div>
+### 💻 Developer Console
 
 <div align="center">
 
@@ -103,24 +88,22 @@ style        clean monochrome, dark aesthetic, zero slop
 
 ---
 
-## Mode
+### 📊 GitHub Overview
 
-```txt
-learning      always
-building      actively
-stack         TypeScript x Electron x Next.js x Node.js
-commits       consistent & clean
-quality       pixel-perfect
-```
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=makszablinkov&theme=github_dark" />
+
+</div>
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=DADADA&center=true&vCenter=true&width=650&lines=commit+clean.;build+fast.;keep+shipping." />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=650&lines=engineered+with+care.;build+fast.+ship+clean.;always+iterating." />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2b2b,50:111111,100:000000&height=130&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:1e293b,50:111827,100:090d16&height=120&section=footer" />
 
 </div>
