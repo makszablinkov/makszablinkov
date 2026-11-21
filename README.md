@@ -14,8 +14,8 @@
 developer:  Maks Zablinkov (@makszablinkov)
 specialty:  Desktop Applications & Full-Stack Systems
 core_stack: TypeScript • Electron • Next.js • Node.js
-database:   PostgreSQL • Prisma ORM • Redis
-focus:      Snappy UI, clean IPC bridges, resilient microservices
+database:   PostgreSQL • Prisma ORM
+focus:      Snappy UI, clean IPC bridges, resilient automation
 status:     Actively engineering & shipping
 philosophy: Build reliable tools. Keep code modular. Eliminate bloat.
 ```
@@ -47,10 +47,8 @@ philosophy: Build reliable tools. Keep code modular. Eliminate bloat.
 
 #### Backend & Data
 
-<img src="https://img.shields.io/badge/Express-0F1420?style=for-the-badge&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-0F1420?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
 <img src="https://img.shields.io/badge/Prisma-0F1420?style=for-the-badge&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-0F1420?style=for-the-badge&logo=redis&logoColor=DC382D" />
 <img src="https://img.shields.io/badge/REST_API-0F1420?style=for-the-badge&logo=fastapi&logoColor=009688" />
 
 <br/>
@@ -60,9 +58,7 @@ philosophy: Build reliable tools. Keep code modular. Eliminate bloat.
 <img src="https://img.shields.io/badge/Git-0F1420?style=for-the-badge&logo=git&logoColor=F05032" />
 <img src="https://img.shields.io/badge/GitHub-0F1420?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub_Actions-0F1420?style=for-the-badge&logo=githubactions&logoColor=2088FF" />
-<img src="https://img.shields.io/badge/VS_Code-0F1420?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
 <img src="https://img.shields.io/badge/Vite-0F1420?style=for-the-badge&logo=vite&logoColor=646CFF" />
-<img src="https://img.shields.io/badge/pnpm-0F1420?style=for-the-badge&logo=pnpm&logoColor=F69220" />
 
 </div>
 
@@ -73,16 +69,6 @@ philosophy: Build reliable tools. Keep code modular. Eliminate bloat.
 <div align="center">
 
 <img src="./assets/showcase.svg" />
-
-</div>
-
----
-
-### 💻 Developer Console
-
-<div align="center">
-
-<img src="./assets/terminal.svg" />
 
 </div>
 
