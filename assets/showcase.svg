@@ -1,182 +1,219 @@
-<svg width="980" height="860" viewBox="0 0 980 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="360" viewBox="0 0 960 360" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="headerGrad" x1="42" y1="40" x2="400" y2="40" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e293b"/>
     </linearGradient>
+    <linearGradient id="sliceGrad" x1="0" y1="0" x2="960" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="960" height="360" rx="22"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+
+      /* 3-slide cycle: 12s total (4s per repo) */
+      @keyframes slide1 {
+        0%, 28% { opacity: 1; transform: translateY(0px); }
+        33%, 95% { opacity: 0; transform: translateY(8px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes slide2 {
+        0%, 28% { opacity: 0; transform: translateY(8px); }
+        33%, 61% { opacity: 1; transform: translateY(0px); }
+        66%, 100% { opacity: 0; transform: translateY(8px); }
+      }
+      @keyframes slide3 {
+        0%, 61% { opacity: 0; transform: translateY(8px); }
+        66%, 94% { opacity: 1; transform: translateY(0px); }
+        100% { opacity: 0; transform: translateY(8px); }
+      }
+
+      @keyframes tab1 {
+        0%, 30% { fill: #1e293b; stroke: #38BDF8; }
+        33%, 96% { fill: #0d1320; stroke: #1e293b; }
+        100% { fill: #1e293b; stroke: #38BDF8; }
+      }
+      @keyframes tab2 {
+        0%, 30% { fill: #0d1320; stroke: #1e293b; }
+        33%, 63% { fill: #1e293b; stroke: #38BDF8; }
+        66%, 100% { fill: #0d1320; stroke: #1e293b; }
+      }
+      @keyframes tab3 {
+        0%, 63% { fill: #0d1320; stroke: #1e293b; }
+        66%, 96% { fill: #1e293b; stroke: #38BDF8; }
+        100% { fill: #0d1320; stroke: #1e293b; }
+      }
+
+      @keyframes progress {
+        0% { width: 0px; }
+        32% { width: 274px; }
+        33% { width: 0px; }
+        65% { width: 274px; }
+        66% { width: 0px; }
+        99% { width: 274px; }
+        100% { width: 0px; }
+      }
+      @keyframes progressPos {
+        0%, 32.9% { transform: translateX(0px); }
+        33%, 65.9% { transform: translateX(298px); }
+        66%, 99.9% { transform: translateX(596px); }
+        100% { transform: translateX(0px); }
+      }
+
+      .s1 { animation: slide1 12s ease-in-out infinite; }
+      .s2 { animation: slide2 12s ease-in-out infinite; }
+      .s3 { animation: slide3 12s ease-in-out infinite; }
+      .t1 { animation: tab1 12s ease-in-out infinite; }
+      .t2 { animation: tab2 12s ease-in-out infinite; }
+      .t3 { animation: tab3 12s ease-in-out infinite; }
+      .prog-wrap { animation: progressPos 12s steps(1) infinite; }
+      .prog-bar { animation: progress 12s linear infinite; }
+    </style>
   </defs>
 
-  <!-- Container -->
-  <rect width="980" height="860" rx="26" fill="#0A0E17"/>
-  <rect x="1" y="1" width="978" height="858" rx="25" stroke="#1E293B" stroke-width="1.5"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Background matching capsule-render slice gradient -->
+    <rect width="960" height="360" fill="url(#bgGrad)"/>
+    <polygon points="0,0 960,0 960,82 0,136" fill="url(#sliceGrad)"/>
 
-  <!-- Top accent bar -->
-  <rect x="42" y="42" width="6" height="46" rx="3" fill="url(#headerGrad)"/>
+    <!-- Subtle top header -->
+    <circle cx="44" cy="38" r="4.5" fill="#38BDF8"/>
+    <text x="60" y="42" fill="#94A3B8" class="mono" font-size="12" font-weight="700" letter-spacing="1.6">SELECTED REPOSITORIES</text>
+    <text x="916" y="42" text-anchor="end" fill="#64748B" class="mono" font-size="11">03 PROJECTS • AUTO-CYCLE</text>
 
-  <text x="64" y="62" fill="#F8FAFC" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="24" font-weight="800" letter-spacing="0.5">
-    ENGINEERING SHOWCASE
-  </text>
-  <text x="64" y="84" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500">
-    Desktop Applications, Discord Ecosystems &amp; Bot Architecture
-  </text>
+    <!-- 3-Tab Menu Bar -->
+    <g transform="translate(40, 62)">
+      <!-- Tab 1 -->
+      <rect class="t1" x="0" y="0" width="284" height="52" rx="12" stroke-width="1.5"/>
+      <text x="18" y="23" fill="#38BDF8" class="mono" font-size="10" font-weight="700">01 / BOT</text>
+      <text x="18" y="41" fill="#F8FAFC" class="sans" font-size="14" font-weight="700">MRP-Helper</text>
+      <circle cx="262" cy="26" r="4" fill="#10B981"/>
 
-  <!-- Separator -->
-  <line x1="42" y1="108" x2="938" y2="108" stroke="#1E293B" stroke-width="1.5"/>
+      <!-- Tab 2 -->
+      <rect class="t2" x="298" y="0" width="284" height="52" rx="12" stroke-width="1.5"/>
+      <text x="316" y="23" fill="#A78BFA" class="mono" font-size="10" font-weight="700">02 / DESKTOP</text>
+      <text x="316" y="41" fill="#F8FAFC" class="sans" font-size="14" font-weight="700">SomeCAD</text>
+      <circle cx="560" cy="26" r="4" fill="#F59E0B"/>
 
-  <!-- Card 1: DepTransCAD -->
-  <g>
-    <rect x="42" y="132" width="426" height="270" rx="20" fill="#0F1420" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="66" y="156" width="36" height="36" rx="10" fill="#161F30" stroke="#2A3854" stroke-width="1"/>
-    
-    <!-- Monitor / Desktop Icon -->
-    <svg x="74" y="164" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="3" width="20" height="14" rx="2"/>
-      <line x1="8" y1="21" x2="16" y2="21"/>
-      <line x1="12" y1="17" x2="12" y2="21"/>
-    </svg>
+      <!-- Tab 3 -->
+      <rect class="t3" x="596" y="0" width="284" height="52" rx="12" stroke-width="1.5"/>
+      <text x="614" y="23" fill="#34D399" class="mono" font-size="10" font-weight="700">03 / SYSTEM</text>
+      <text x="614" y="41" fill="#F8FAFC" class="sans" font-size="14" font-weight="700">ERLC-Russia-Bot</text>
+      <circle cx="858" cy="26" r="4" fill="#10B981"/>
 
-    <text x="114" y="180" fill="#F1F5F9" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800">DepTransCAD</text>
+      <!-- Active progress bar under current tab -->
+      <g class="prog-wrap">
+        <rect class="prog-bar" x="5" y="49" height="3" rx="1.5" fill="url(#accentLine)"/>
+      </g>
+    </g>
 
-    <!-- Badges -->
-    <rect x="340" y="162" width="104" height="24" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="392" y="178" text-anchor="middle" fill="#93C5FD" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">ELECTRON APP</text>
+    <!-- Main Showcase Panel -->
+    <rect x="40" y="134" width="880" height="190" rx="16" fill="#0B111E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.5"/>
 
-    <rect x="66" y="210" width="70" height="22" rx="11" fill="#064E3B" stroke="#059669" stroke-width="1"/>
-    <text x="101" y="225" text-anchor="middle" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">ACTIVE</text>
+    <!-- SLIDE 1: MRP-Helper -->
+    <g class="s1">
+      <rect x="68" y="160" width="46" height="46" rx="12" fill="#162033" stroke="#26354F" stroke-width="1"/>
+      <svg x="80" y="172" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+      </svg>
 
-    <text x="66" y="268" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">
-      <tspan x="66" dy="0">Cross-platform CAD &amp; dispatcher workstation</tspan>
-      <tspan x="66" dy="22">with local state sync, IPC bridge &amp; map UI.</tspan>
-    </text>
+      <text x="132" y="182" fill="#F8FAFC" class="sans" font-size="22" font-weight="800">MRP-Helper</text>
+      <text x="132" y="202" fill="#64748B" class="mono" font-size="12">makszablinkov/MRP-Helper</text>
 
-    <!-- Tags -->
-    <rect x="66" y="340" width="96" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="114" y="361" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Electron</text>
+      <!-- Status Pill -->
+      <rect x="812" y="164" width="80" height="26" rx="13" fill="#064E3B" stroke="#059669" stroke-width="1"/>
+      <text x="852" y="181" text-anchor="middle" fill="#6EE7B7" class="mono" font-size="10.5" font-weight="700">ACTIVE</text>
 
-    <rect x="172" y="340" width="115" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="229.5" y="361" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">TypeScript</text>
+      <text x="68" y="242" fill="#CBD5E1" class="sans" font-size="15">
+        Multi-functional assistant for Moscow RolePlay: moderation tools, player helpers &amp; server utilities.
+      </text>
 
-    <rect x="297" y="340" width="80" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="337" y="361" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">React</text>
+      <!-- Tech Pills -->
+      <rect x="68" y="268" width="106" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="121" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">TypeScript</text>
+
+      <rect x="184" y="268" width="88" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="228" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">Node.js</text>
+
+      <rect x="282" y="268" width="106" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="335" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">Discord.js</text>
+    </g>
+
+    <!-- SLIDE 2: SomeCAD (In work) -->
+    <g class="s2">
+      <rect x="68" y="160" width="46" height="46" rx="12" fill="#162033" stroke="#26354F" stroke-width="1"/>
+      <svg x="80" y="172" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+        <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+        <line x1="12" y1="22.08" x2="12" y2="12"/>
+      </svg>
+
+      <text x="132" y="182" fill="#F8FAFC" class="sans" font-size="22" font-weight="800">SomeCAD</text>
+      <text x="132" y="202" fill="#64748B" class="mono" font-size="12">makszablinkov/SomeCAD</text>
+
+      <!-- Status Pill -->
+      <rect x="796" y="164" width="96" height="26" rx="13" fill="#451A03" stroke="#D97706" stroke-width="1"/>
+      <text x="844" y="181" text-anchor="middle" fill="#FCD34D" class="mono" font-size="10.5" font-weight="700">IN WORK</text>
+
+      <text x="68" y="242" fill="#CBD5E1" class="sans" font-size="15">
+        Modern lightweight CAD &amp; 3D engineering workspace built for fast desktop modeling workflows.
+      </text>
+
+      <!-- Tech Pills -->
+      <rect x="68" y="268" width="106" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="121" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">TypeScript</text>
+
+      <rect x="184" y="268" width="96" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="232" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">Electron</text>
+
+      <rect x="290" y="268" width="86" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="333" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">3D / CAD</text>
+    </g>
+
+    <!-- SLIDE 3: ERLC-Russia-Bot -->
+    <g class="s3">
+      <rect x="68" y="160" width="46" height="46" rx="12" fill="#162033" stroke="#26354F" stroke-width="1"/>
+      <svg x="80" y="172" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4" y="4" width="16" height="16" rx="2"/>
+        <rect x="9" y="9" width="6" height="6"/>
+        <line x1="9" y1="1" x2="9" y2="4"/>
+        <line x1="15" y1="1" x2="15" y2="4"/>
+        <line x1="9" y1="20" x2="9" y2="23"/>
+        <line x1="15" y1="20" x2="15" y2="23"/>
+      </svg>
+
+      <text x="132" y="182" fill="#F8FAFC" class="sans" font-size="22" font-weight="800">ERLC-Russia-Bot</text>
+      <text x="132" y="202" fill="#64748B" class="mono" font-size="12">makszablinkov/ERLC-Russia-Bot</text>
+
+      <!-- Status Pill -->
+      <rect x="812" y="164" width="80" height="26" rx="13" fill="#064E3B" stroke="#059669" stroke-width="1"/>
+      <text x="852" y="181" text-anchor="middle" fill="#6EE7B7" class="mono" font-size="10.5" font-weight="700">ACTIVE</text>
+
+      <text x="68" y="242" fill="#CBD5E1" class="sans" font-size="15">
+        Scalable Discord core: hierarchy sync, logging, CivOps player economy, custom OAuth2 &amp; Prisma.
+      </text>
+
+      <!-- Tech Pills -->
+      <rect x="68" y="268" width="106" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="121" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">TypeScript</text>
+
+      <rect x="184" y="268" width="88" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="228" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">Node.js</text>
+
+      <rect x="282" y="268" width="84" height="30" rx="15" fill="#131C2E" stroke="#26354F" stroke-width="1"/>
+      <text x="324" y="287" text-anchor="middle" fill="#E2E8F0" class="mono" font-size="11.5" font-weight="600">Prisma</text>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="0.75" y="0.75" width="958.5" height="358.5" rx="21.25" stroke="#1E293B" stroke-width="1.5"/>
   </g>
-
-  <!-- Card 2: Департамент Транспорта Москвы (Bot) -->
-  <g>
-    <rect x="512" y="132" width="426" height="270" rx="20" fill="#0F1420" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="536" y="156" width="36" height="36" rx="10" fill="#161F30" stroke="#2A3854" stroke-width="1"/>
-    
-    <!-- Transit / Shield Icon -->
-    <svg x="544" y="164" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="3" y="3" width="18" height="14" rx="2"/>
-      <path d="M7 17v2"/>
-      <path d="M17 17v2"/>
-      <circle cx="7.5" cy="12.5" r="1.5" fill="#38BDF8"/>
-      <circle cx="16.5" cy="12.5" r="1.5" fill="#38BDF8"/>
-    </svg>
-
-    <text x="584" y="180" fill="#F1F5F9" font-family="'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800">ДепТранс Москвы (Бот)</text>
-
-    <!-- Badges -->
-    <rect x="806" y="162" width="108" height="24" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="860" y="178" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">DISCORD BOT</text>
-
-    <rect x="536" y="210" width="70" height="22" rx="11" fill="#064E3B" stroke="#059669" stroke-width="1"/>
-    <text x="571" y="225" text-anchor="middle" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">ACTIVE</text>
-
-    <text x="536" y="268" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">
-      <tspan x="536" dy="0">Specialized Discord bot for transit operations:</tspan>
-      <tspan x="536" dy="22">staff shifts, dispatch logs, tickets &amp; analytics.</tspan>
-    </text>
-
-    <!-- Tags -->
-    <rect x="536" y="340" width="90" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="581" y="361" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Node.js</text>
-
-    <rect x="636" y="340" width="105" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="688.5" y="361" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Discord.js</text>
-
-    <rect x="751" y="340" width="86" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="794" y="361" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Prisma</text>
-  </g>
-
-  <!-- Card 3: ERLC-Russia-Bot -->
-  <g>
-    <rect x="42" y="430" width="426" height="270" rx="20" fill="#0F1420" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="66" y="454" width="36" height="36" rx="10" fill="#161F30" stroke="#2A3854" stroke-width="1"/>
-    
-    <!-- Bot / Server Icon -->
-    <svg x="74" y="462" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="4" y="4" width="16" height="16" rx="2"/>
-      <rect x="9" y="9" width="6" height="6"/>
-      <line x1="9" y1="1" x2="9" y2="4"/>
-      <line x1="15" y1="1" x2="15" y2="4"/>
-      <line x1="9" y1="20" x2="9" y2="23"/>
-      <line x1="15" y1="20" x2="15" y2="23"/>
-    </svg>
-
-    <text x="114" y="478" fill="#F1F5F9" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800">ERLC-Russia-Bot</text>
-
-    <!-- Badges -->
-    <rect x="332" y="460" width="112" height="24" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="388" y="476" text-anchor="middle" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">DISCORD CORE</text>
-
-    <rect x="66" y="508" width="70" height="22" rx="11" fill="#064E3B" stroke="#059669" stroke-width="1"/>
-    <text x="101" y="523" text-anchor="middle" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">ACTIVE</text>
-
-    <text x="66" y="566" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">
-      <tspan x="66" dy="0">Scalable Discord bot: hierarchy sync, logging,</tspan>
-      <tspan x="66" dy="22">CivOps player economy, custom OAuth2 &amp; Prisma.</tspan>
-    </text>
-
-    <!-- Tags -->
-    <rect x="66" y="638" width="115" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="123.5" y="659" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">TypeScript</text>
-
-    <rect x="191" y="638" width="90" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="236" y="659" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Node.js</text>
-
-    <rect x="291" y="638" width="86" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="334" y="659" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Prisma</text>
-  </g>
-
-  <!-- Card 4: MRP-Helper -->
-  <g>
-    <rect x="512" y="430" width="426" height="270" rx="20" fill="#0F1420" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="536" y="454" width="36" height="36" rx="10" fill="#161F30" stroke="#2A3854" stroke-width="1"/>
-    
-    <!-- Sparkles / Helper Icon -->
-    <svg x="544" y="462" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-    </svg>
-
-    <text x="584" y="478" fill="#F1F5F9" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800">MRP-Helper</text>
-
-    <!-- Badges -->
-    <rect x="802" y="460" width="112" height="24" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="858" y="476" text-anchor="middle" fill="#FCD34D" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">UTILITY BOT</text>
-
-    <rect x="536" y="508" width="70" height="22" rx="11" fill="#064E3B" stroke="#059669" stroke-width="1"/>
-    <text x="571" y="523" text-anchor="middle" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">ACTIVE</text>
-
-    <text x="536" y="566" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="400">
-      <tspan x="536" dy="0">Multi-functional assistant for Moscow RolePlay:</tspan>
-      <tspan x="536" dy="22">moderation tools, player helpers &amp; server utilities.</tspan>
-    </text>
-
-    <!-- Tags -->
-    <rect x="536" y="638" width="115" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="593.5" y="659" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">TypeScript</text>
-
-    <rect x="661" y="638" width="90" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="706" y="659" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Node.js</text>
-
-    <rect x="761" y="638" width="105" height="32" rx="16" fill="#161F30" stroke="#25334A" stroke-width="1"/>
-    <text x="813.5" y="659" text-anchor="middle" fill="#E2E8F0" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600">Discord.js</text>
-  </g>
-
-  <!-- Footer Info -->
-  <circle cx="48" cy="824" r="4" fill="#10B981"/>
-  <text x="62" y="828" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="12">
-    all systems operational • continuous integration active
-  </text>
 </svg>
