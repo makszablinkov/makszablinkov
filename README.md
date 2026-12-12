@@ -70,7 +70,7 @@ philosophy: Build reliable tools. Keep code modular. Eliminate bloat.
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:090d16,50:111827,100:1e293b&height=160&section=header&text=Selected%20Projects&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=MRP-Helper%20%E2%80%A2%20SomeCAD%20(In%20work)%20%E2%80%A2%20ERLC-Russia-Bot&descSize=15&descAlignY=66" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=860&lines=MRP-Helper+%E2%80%94+Moscow+RolePlay+Assistant;SomeCAD+(In+work)+%E2%80%94+Desktop+CAD+Workspace;ERLC-Russia-Bot+%E2%80%94+Scalable+Discord+Core" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=860&lines=MRP-Helper+%E2%80%94+Moscow+RolePlay+Assistant;SomeCAD+(In+work)+%E2%80%94+RP+Dispatch+%26+MDT+System;ERLC-Russia-Bot+%E2%80%94+Scalable+Discord+Core" />
 
 <br/>
 
