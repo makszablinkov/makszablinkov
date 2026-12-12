@@ -68,7 +68,15 @@ philosophy: Build reliable tools. Keep code modular. Eliminate bloat.
 
 <div align="center">
 
-<img src="./assets/showcase.svg" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:090d16,50:111827,100:1e293b&height=160&section=header&text=Selected%20Projects&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=MRP-Helper%20%E2%80%A2%20SomeCAD%20(In%20work)%20%E2%80%A2%20ERLC-Russia-Bot&descSize=15&descAlignY=66" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=22&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=860&lines=MRP-Helper+%E2%80%94+Moscow+RolePlay+Assistant;SomeCAD+(In+work)+%E2%80%94+Desktop+CAD+Workspace;ERLC-Russia-Bot+%E2%80%94+Scalable+Discord+Core" />
+
+<br/>
+
+<a href="https://github.com/makszablinkov/MRP-Helper"><img src="https://img.shields.io/badge/MRP--Helper-0F1420?style=for-the-badge&logo=github&logoColor=38BDF8" /></a>
+<a href="https://github.com/makszablinkov/SomeCAD"><img src="https://img.shields.io/badge/SomeCAD_(In_work)-0F1420?style=for-the-badge&logo=github&logoColor=F59E0B" /></a>
+<a href="https://github.com/makszablinkov/ERLC-Russia-Bot"><img src="https://img.shields.io/badge/ERLC--Russia--Bot-0F1420?style=for-the-badge&logo=github&logoColor=10B981" /></a>
 
 </div>
 
